@@ -15,6 +15,7 @@ export default defineConfig({
       shared: {
         react: { singleton: true, requiredVersion: false },
         "react-dom": { singleton: true, requiredVersion: false },
+        "react-router-dom": { singleton: true }
       },
     }),
   ],

@@ -1,13 +1,18 @@
-export default function App({ user, onLogout }) {
+import { Link, Routes, Route } from "react-router-dom";
+import Home from "./pages/home";
+import Reports from "./pages/reports";
+import Setting from "./pages/settings";
+import DashboardLayout from "./DashboardLayout";
+
+export default function App(props) {
   return (
-    <div style={{ border: "2px solid #4caf50", padding: 16 }}>
-      <h2>Microfrontend Dashboard</h2>
-      <p>Este componente vem de outro app 🚀</p>
-
-      <p>Usuário logado: <strong>{user?.name}</strong></p>
-
-      <button onClick={onLogout}>Logout (evento enviado ao host)</button>
-    </div>
+      <Routes>
+        <Route element={<DashboardLayout {...props} />}>
+          <Route index element={<Home />} />
+          <Route path="reports" element={<Reports />} />
+          <Route path="settings" element={<Setting />} />
+        </Route>
+      </Routes>
   );
 }
 
