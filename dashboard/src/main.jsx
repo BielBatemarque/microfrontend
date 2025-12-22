@@ -5,8 +5,6 @@ import { MemoryRouter } from 'react-router-dom';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-      <MemoryRouter basename="/dashboard">
-        <App />
-      </MemoryRouter>
+    <App />
   </StrictMode>
 )

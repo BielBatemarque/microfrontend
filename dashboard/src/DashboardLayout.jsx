@@ -8,9 +8,9 @@ export default function DashboardLayout ({ user, onLogout }){
 
             <p>Usuário logado: <strong>{user?.name}</strong></p>
             <nav style={{display: "flex", justifyContent: "space-between"}}>
-                <Link to="" relative="route">Home</Link>
-                <Link to="reports" relative="route">Reports</Link>
-                <Link to="settings" relative="route">Settings</Link>
+                <Link to="">Home</Link>
+                <Link to="reports">Reports</Link>
+                <Link to="settings">Settings</Link>
             </nav>
             <hr />
 

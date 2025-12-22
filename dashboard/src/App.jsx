@@ -7,7 +7,7 @@ import DashboardLayout from "./DashboardLayout";
 export default function App(props) {
   return (
       <Routes>
-        <Route element={<DashboardLayout {...props} />}>
+        <Route path="/" element={<DashboardLayout {...props} />}>
           <Route index element={<Home />} />
           <Route path="reports" element={<Reports />} />
           <Route path="settings" element={<Setting />} />
